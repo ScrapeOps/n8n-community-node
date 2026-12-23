@@ -9,9 +9,9 @@ The **[ScrapeOps n8n node](https://n8n.io/integrations/scrapeops/)** is a powerf
 
 ## What is ScrapeOps?
 
-[ScrapeOps](https://scrapeops.io) provides a suite of tools to simplify web scraping operations:
+[ScrapeOps](https://scrapeops.io) aggregates 20+ web scraping APIs and residential proxy providers into one integration, routes each website to the best-performing option at the lowest cost, and switches automatically when one fails. This node gives you access to:
 
-- **🔀 Proxy API**: Access high-quality proxies through a single endpoint for reliable web scraping
+- **🔀 Proxy API** (the ScrapeOps [Web Scraping API](https://scrapeops.io/proxy-api-aggregator/)): Send a URL and we use the best-performing web scraping API for that website
 - **📊 Parser API**: Extract structured data from HTML content of popular websites
 - **💾 Data API**: Retrieve and query data from ScrapeOps datasets
 
